@@ -1,0 +1,55 @@
+/*-------------Header-----------------*/
+
+/*------------Navebar-----------------*/
+
+@media screen and (max-width: 630px ) {
+/*-----------Menu------------------*/
+    header nav#nav-esq{
+        justify-content: space-between;
+    }  
+    header nav#nav-esq ul#icone-menu{
+        display:flex;
+    }
+    header nav#nav-esq ul#icone-menu li#menu{
+        display: flex;
+    }
+
+    header nav#nav-esq ul#icone-menu li#menuX{
+        display: none;
+    }
+/*-----------------menu aparece e some acima-----*/
+    header nav#nav-esq ul#menuprincipal{
+        flex-direction: column;
+        width: 80%;
+        /*height: 85vh;*/
+        background: linear-gradient(rgb(156,125,29) 0%, rgba(115,107,2.255) 45%, rgb(156,125,29) 100%);
+        padding-top: .5rem;
+
+        position:absolute;
+        top: 9.3rem;
+        right: 0;
+        z-index: 999;
+
+        display: none;
+
+    }
+    header nav#nav-esq ul#menuprincipal li{
+        margin: .5rem;
+        margin-left: 1rem;
+
+    }
+    header nav#nav-esq ul#menuprincipal li a{
+        font-size: 120%;
+    }
+}
+
+/*-----------------Footer--------------*/
+
+@media screen and (max-width: 765px) {
+    footer div.footer-container div.footer-info{
+        width: 95%;
+    }
+    footer div.footer-container div.footer-info div.Regador div.imagem-regador{
+        max-width: 200px;
+    }
+}

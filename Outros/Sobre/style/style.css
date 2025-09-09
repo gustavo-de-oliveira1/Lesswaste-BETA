@@ -1,0 +1,146 @@
+/*
+Cores
+#736B02
+#F6D200
+#F2C185
+#F28F38
+#8C5423
+*/
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: 'Open Sans', sans-serif;
+}
+
+h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-shadow: 4px 4px 6px #000;
+    font-weight: 700;
+    font-size: max(44px, 5.2vw);
+    color: #736B02;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 4px 4px 4px white;
+    font-weight: 700;
+    font-size: max(20px, 2.8vw);
+    color: #8C5423;
+    margin-top: 30px;
+}
+
+/* Caixa branca de conteúdo no meio */
+.container-sobre {
+    background-color: white;
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+}
+
+.container-sobre p {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.container-sobre strong {
+    color: #8C5423;
+}
+
+.referencias {
+    margin-top: 40px;
+}
+
+.referencias p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Header (mantido como no site principal) */
+header {
+    max-width: 100%;
+    height: 150px;
+    background: url('../../images/headerFundo.jpg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+
+header nav#nav-esq {
+    width: 100%;
+    height: 150px;
+    background-color: #736B02;
+
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+}
+
+header nav#nav-esq div#logo {
+    width: 100px;
+    height: 120px;
+    margin-left: 5rem;
+}
+
+header nav#nav-esq div#logo img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+header nav#nav-esq ul#icone-menu {
+    display: none;
+}
+
+header nav#nav-esq ul#icone-menu li {
+    list-style: none;
+}
+
+header nav#nav-esq ul#icone-menu li ion-icon {
+    font-size: 50px;
+    color: black;
+    margin-right: 2rem;
+}
+
+header nav#nav-esq ul#menuprincipal {
+    margin-left: 5rem;
+    display: flex;
+    flex-flow: row wrap;
+}
+
+header nav#nav-esq ul#menuprincipal li {
+    list-style: none;
+    margin-right: 2rem;
+}
+
+header nav#nav-esq ul#menuprincipal li a {
+    text-decoration: none;
+    color: white;
+    font-size: 100%;
+    text-shadow: 4px 6px 10px black;
+    padding-bottom: 10px;
+    transition: .3s ease-out;
+}
+
+header nav#nav-esq ul#menuprincipal li a:hover {
+    border-bottom: 1px solid white;
+    opacity: .6;
+}
+
+/* Responsividade */
+@media screen and (max-width: 768px) {
+    .container-sobre {
+        padding: 20px;
+        margin: 20px auto;
+    }
+}

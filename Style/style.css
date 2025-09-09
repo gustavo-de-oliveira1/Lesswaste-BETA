@@ -1,0 +1,353 @@
+/*
+Cores
+#736B02
+#F6D200
+#F2C185
+#F28F38
+#8C5423
+
+fontes: Em images
+*/
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+    text-shadow: 4px 4px 6px #000;
+    font-weight: 700;
+    font-size: max(44px, 5.2vw);
+}
+
+h2{
+    font-family: Arial, Helvetica, sans-serif;
+    text-shadow: 4px 4px 4px white;
+    font-weight: 700;
+    font-size: max(20px, 2.8vw);
+}
+
+div.chamada a {
+    font-size: max(16px, 1.8vw);
+    color: #FFF;
+    text-decoration: none;
+    padding: 20px 80px;
+    border-radius: 50px;
+    font-weight: 600;
+    background: linear-gradient(
+    135deg,
+    #F28F38 0%,     /* Laranja queimado - destaque quente */
+    #8C5423 50%,    /* Marrom - conexão com terra/natureza */
+    #736B02 100%    /* Verde-musgo - combina com o topo do site */
+    );
+
+    display: inline-block;
+
+    animation-name: HeaderA-moverParaCima;
+    animation-duration: 1s;
+    animation-delay: 1s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: backwards;
+    transition: .3s ease-in-out;
+}
+
+div.chamada a:hover {
+    opacity: .8;
+}
+
+
+header{
+    max-width: 100%;
+    height: 90vh;
+    background:url('../images/headerFundo.jpg.jpg');
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+}
+/*-------Navebar---------*/
+header nav#nav-esq{
+    width: 100%;
+    height: 150px;
+    background-color:#736B02;
+
+    display: flex;
+    flex-flow: row;
+    align-items: center;
+}
+
+/*--------Logo--------*/
+header nav#nav-esq div#logo{
+    width: 100px;
+    height: 120px;
+    margin-left: 5rem;
+}
+header nav#nav-esq div#logo img{
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/*-------conteudo---------*/
+header nav#nav-esq ul#icone-menu{
+    display: none; 
+
+}
+
+header nav#nav-esq ul#icone-menu li{
+    list-style: none;
+}
+
+header nav#nav-esq ul#icone-menu li ion-icon{
+    font-size: 50px;
+    color: black;
+    margin-right: 2rem;
+}
+
+/*-----segundo menu------*/
+header nav#nav-esq ul#menuprincipal{
+    margin-left: 5rem;
+    display: flex;
+    flex-flow: row wrap;
+
+}
+header nav#nav-esq ul#menuprincipal li{
+    list-style: none;
+    margin-right: 2rem;
+}
+header nav#nav-esq ul#menuprincipal li a{
+    text-decoration: none;
+    color: white;
+    font-size: 100%;
+    text-shadow: 4px 6px 10px black;
+    padding-bottom: 10px;
+    transition: .3s ease-out;
+}
+header nav#nav-esq ul#menuprincipal li a:hover{
+    border-bottom: 1px solid white;
+    opacity: .6;
+}
+
+/*----------Fim parte desktop do menu----------------*/
+
+header div.chamada{
+    position: absolute;
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+header div.chamada h2{
+    color: rgb(27, 25, 25);
+    margin-bottom: 55px;
+
+    animation-name: HeaderH1-moverParaesquerda;
+    animation-duration: 1.5s;
+    animation-delay: 0.5s;
+    animation-timing-function: ease-out;
+    animation-fill-mode:backwards;
+}
+
+
+/*-------------SOBRE---------------------*/
+section.sobre{
+    max-width: 100%;
+    padding: 60px;
+    padding-bottom: 30px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+section.sobre div.sobre-mestre{
+    text-align: center;
+    margin-bottom: 40px;
+}
+section.sobre div.sobre-mestre img{
+    border: 2px solid #BF9765;
+}
+section.sobre div.sobre-mestre h2{
+    font-size: max(22px, 1.8vw);
+    margin-top: 10px;
+}
+/*------------Ideias-------------------*/
+section.sus{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-top: 5px solid #8C5423;
+    border-bottom: 5px solid #8C5423;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    margin-bottom: 60px;
+
+    background-color: #736B02 ;
+}
+
+section.sus h2{
+    margin-top: 40px;
+    margin-bottom: 50px;
+    max-width: 950px;
+    text-align: center;
+    color: black;
+    font-size: max(22px, 2.8vw);
+}
+
+section.sus div.sus-mestre{
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+section.sus div.sus-mestre div.sus-texto{
+    max-width: 800px;
+    text-align: left;
+    line-height: 2;
+
+    margin-bottom: 20px;
+}
+
+section.sus div.sus-mestre div.sus-texto p{
+    width: 95%;
+    margin:auto;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    font-size: max(16px, 1vw);
+
+}
+
+section.sus div.sus-mestre div.sus-img{
+    max-width: 400px;
+}
+
+section.sus div.sus-mestre div.sus-img img{
+    max-width: 100%;
+}
+
+/*----------Seção blogs-----------*/
+section.blogs{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-top: 5px solid #8C5423;
+    border-bottom: 5px solid #8C5423;
+    padding-top: 20px;
+    padding-bottom: 40px;
+    margin-bottom: 60px;
+}
+
+section.blogs h2{
+    margin-top: 40px;
+    margin-bottom: 50px;
+    max-width: 850px;
+    font-size: max(22px, 2.8vw);
+    text-align: center;
+    color: #000;
+}
+
+section.blogs div.blogs-container{
+    width: 90%;
+    display:flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+/*-----------Footer----------------*/
+footer{
+    width: 100%;
+    background-color: #736B02;
+    padding-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+footer div.footer-container{
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+footer div.footer-container div.logo-footer{
+    width: 150px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    cursor:pointer;
+}
+
+footer div.footer-container div.logo-footer img{
+    max-width: 100%;
+}
+footer div.footer-container div.footer-info{
+    width: 70%;
+    margin-bottom: 50px;
+    padding-top: 20px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+footer div.footer-container div.footer-info nav.nav-footer ul{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+}
+
+footer div.footer-container div.footer-info nav.nav-footer ul li{
+    list-style: none;
+    margin-bottom: 15px;
+}
+
+footer div.footer-container div.footer-info nav.nav-footer ul li a{
+    text-decoration: none;
+    color:#FFF;
+    font-size: 110%;
+    padding: 10px 15px;
+
+
+    transition: .3s ease-out;
+}
+
+footer div.footer-container div.footer-info nav.nav-footer ul li a:hover{
+    border: 2px solid #8C5423;
+}
+
+footer div.footer-container div.footer-info div.Regador{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer div.footer-container div.footer-info div.Regador span{
+    font-family: 'Times New Roman', Times, serif;
+    color: #FFF;
+    font-size: max(16px, 1.5vw);
+    margin-bottom: 15px;
+}
+
+footer div.footer-container div.footer-info div.Regador div.imagem-regador{
+    max-width: 200px;
+}
+
+footer div.footer-container div.footer-info div.Regador div.imagem-regador img{
+    max-width: 100%;
+}
+
+footer span.autorais{
+    color: white;
+    font-size: max(14px, 1.8vw);
+    margin-top: 20px;
+
+}
